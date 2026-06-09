@@ -1,2 +1,6 @@
 "// Versi¢n Base de la Calculadora." 
+<<<<<<< HEAD
 "[Operaci¢n] Funci¢n Suma Implementada" 
+=======
+"[Operaci¢n] Funci¢n Resta Implementada." 
+>>>>>>> feature/resta
